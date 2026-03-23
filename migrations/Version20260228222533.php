@@ -1,0 +1,37 @@
+<?php
+
+declare(strict_types=1);
+
+namespace DoctrineMigrations;
+
+use Doctrine\DBAL\Schema\Schema;
+use Doctrine\Migrations\AbstractMigration;
+
+/**
+ * Auto-generated Migration: Please modify to your needs!
+ */
+final class Version20260228222533 extends AbstractMigration
+{
+    public function getDescription(): string
+    {
+        return '';
+    }
+
+    public function up(Schema $schema): void
+    {
+        // this up() migration is auto-generated, please modify it to your needs
+        $this->addSql('ALTER TABLE characters ADD COLUMN loot_pool CLOB DEFAULT \'[]\' NOT NULL');
+        $this->addSql('ALTER TABLE characters ADD COLUMN inventory CLOB DEFAULT \'[]\' NOT NULL');
+    }
+
+    public function down(Schema $schema): void
+    {
+        // this down() migration is auto-generated, please modify it to your needs
+        $this->addSql('CREATE TEMPORARY TABLE __temp__characters AS SELECT id, name, hp, max_hp, attack, defense, symbol, x, y, dungeon_map_id FROM characters');
+        $this->addSql('DROP TABLE characters');
+        $this->addSql('CREATE TABLE characters (id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, name VARCHAR(255) NOT NULL, hp INTEGER NOT NULL, max_hp INTEGER NOT NULL, attack INTEGER NOT NULL, defense INTEGER NOT NULL, symbol VARCHAR(1) NOT NULL, x INTEGER NOT NULL, y INTEGER NOT NULL, dungeon_map_id INTEGER DEFAULT NULL, CONSTRAINT FK_3A29410E1D72DE9E FOREIGN KEY (dungeon_map_id) REFERENCES dungeon_maps (id) NOT DEFERRABLE INITIALLY IMMEDIATE)');
+        $this->addSql('INSERT INTO characters (id, name, hp, max_hp, attack, defense, symbol, x, y, dungeon_map_id) SELECT id, name, hp, max_hp, attack, defense, symbol, x, y, dungeon_map_id FROM __temp__characters');
+        $this->addSql('DROP TABLE __temp__characters');
+        $this->addSql('CREATE INDEX IDX_3A29410E1D72DE9E ON characters (dungeon_map_id)');
+    }
+}

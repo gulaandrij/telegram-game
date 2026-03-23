@@ -1,0 +1,155 @@
+items:
+    iron_sword:
+        name: "Iron Sword"
+        description: "A simple sword of forged iron, sturdy and reliable."
+        type: "item"
+        slot: "hand"
+        hands: 1
+        rarity: "common"
+        drop_chance: 80
+        stats: { attack: 5 }
+        classes: ["warrior", "rogue"]
+    wooden_staff:
+        name: "Wooden Staff"
+        description: "An old wooden staff, infused with a faint magical energy."
+        type: "item"
+        slot: "hand"
+        hands: 2
+        rarity: "common"
+        drop_chance: 80
+        stats: { attack: 3, mana: 10 }
+        classes: ["mage"]
+    leather_armor:
+        name: "Leather Armor"
+        description: "Simple leather armor that provides basic protection without hindering movement."
+        type: "item"
+        slot: "chest"
+        rarity: "common"
+        drop_chance: 80
+        stats: { defense: 3 }
+        classes: ["warrior", "rogue", "mage"]
+    plate_mail:
+        name: "Plate Mail"
+        description: "Heavy plate armor, offering superior protection at the cost of weight."
+        type: "item"
+        slot: "chest"
+        rarity: "rare"
+        drop_chance: 40
+        stats: { defense: 8 }
+        classes: ["warrior"]
+    magic_robe:
+        name: "Magic Robe"
+        description: "A robe woven with silken threads and enchanted to bolster mana reserves."
+        type: "item"
+        slot: "chest"
+        rarity: "rare"
+        drop_chance: 40
+        stats: { defense: 2, mana: 20 }
+        classes: ["mage"]
+    dagger:
+        name: "Dagger"
+        description: "A small, sharp blade, perfect for quick strikes or concealment."
+        type: "item"
+        slot: "hand"
+        hands: 1
+        rarity: "common"
+        drop_chance: 90
+        stats: { attack: 2 }
+        classes: ["warrior", "rogue", "mage"]
+    shadow_cloak:
+        name: "Shadow Cloak"
+        description: "A dark cloak that seems to absorb light, favored by those who dwell in the shadows."
+        type: "item"
+        slot: "chest"
+        rarity: "epic"
+        drop_chance: 20
+        stats: { defense: 4, attack: 2 }
+        classes: ["rogue"]
+    steel_helmet:
+        name: "Steel Helmet"
+        description: "A simple steel helmet to protect the head from heavy blows."
+        type: "item"
+        slot: "helmet"
+        rarity: "common"
+        drop_chance: 70
+        stats: { defense: 2 }
+        classes: ["warrior", "rogue"]
+    leather_boots:
+        name: "Leather Boots"
+        description: "Comfortable boots that provide a small amount of protection."
+        type: "item"
+        slot: "boots"
+        rarity: "common"
+        drop_chance: 70
+        stats: { defense: 1 }
+        classes: ["warrior", "rogue", "mage"]
+    iron_legs:
+        name: "Iron Legs"
+        description: "Iron greaves to protect the legs in combat."
+        type: "item"
+        slot: "leg"
+        rarity: "common"
+        drop_chance: 60
+        stats: { defense: 2 }
+        classes: ["warrior"]
+    gauntlets:
+        name: "Gauntlets"
+        description: "Protective gloves that also improve grip on weapons."
+        type: "item"
+        slot: "hand_armor"
+        rarity: "common"
+        drop_chance: 70
+        stats: { defense: 1, attack: 1 }
+        classes: ["warrior", "rogue"]
+    silver_necklace:
+        name: "Silver Necklace"
+        description: "A shimmering silver necklace that resonates with mana."
+        type: "item"
+        slot: "necklace"
+        rarity: "rare"
+        drop_chance: 30
+        stats: { mana: 10 }
+        classes: ["warrior", "rogue", "mage"]
+    gold_ring:
+        name: "Gold Ring"
+        description: "A fine gold ring that provides a balanced boost to offense and defense."
+        type: "item"
+        slot: "ring"
+        rarity: "rare"
+        drop_chance: 30
+        stats: { attack: 1, defense: 1 }
+        classes: ["warrior", "rogue", "mage"]
+    legendary_sword:
+        name: "Excalibur"
+        description: "The sword of kings, legendary for its power and grace."
+        type: "item"
+        slot: "hand"
+        hands: 1
+        rarity: "legendary"
+        drop_chance: 5
+        stats: { attack: 20, defense: 5 }
+        classes: ["warrior"]
+    health_potion:
+        name: "Health Potion"
+        description: "A vibrant red potion that quickly heals wounds."
+        type: "potion"
+        drop_chance: 60
+        stats: { hp: 50 }
+    mana_potion:
+        name: "Mana Potion"
+        description: "A deep blue potion that restores magical energy."
+        type: "potion"
+        drop_chance: 60
+        stats: { mana: 50 }
+    gold_pouch:
+        name: "Gold Pouch"
+        description: "A small pouch filled with jingle of gold coins."
+        type: "gold"
+        drop_chance: 100
+        stats: { amount: 25 }
+    gold_chest:
+        name: "Gold Chest"
+        description: "A hefty chest filled with a significant amount of gold."
+        type: "gold"
+        drop_chance: 30
+        stats: { amount: 100 }

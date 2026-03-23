@@ -1,0 +1,65 @@
+monsters:
+    goblin:
+        name: "Goblin"
+        type: "simple"
+        hp: 30
+        attack: 8
+        defense: 2
+        symbol: "g"
+        loot_pool: ["iron_sword", "leather_armor", "gold_pouch", "dagger"]
+    slime:
+        name: "Slime"
+        type: "simple"
+        hp: 20
+        attack: 5
+        defense: 1
+        symbol: "s"
+        loot_pool: ["gold_pouch", "health_potion"]
+    orc:
+        name: "Orc"
+        type: "medium"
+        hp: 60
+        attack: 12
+        defense: 5
+        symbol: "o"
+        loot_pool: ["iron_sword", "plate_mail", "gold_pouch", "health_potion"]
+    skeleton:
+        name: "Skeleton"
+        type: "medium"
+        hp: 45
+        attack: 15
+        defense: 3
+        symbol: "S"
+        loot_pool: ["iron_sword", "dagger", "gold_pouch"]
+    dragon:
+        name: "Dragon"
+        type: "hard"
+        hp: 180
+        attack: 28
+        defense: 12
+        symbol: "D"
+        loot_pool: ["plate_mail", "magic_robe", "gold_chest", "health_potion", "mana_potion", "shadow_cloak"]
+    golem:
+        name: "Golem"
+        type: "hard"
+        hp: 150
+        attack: 20
+        defense: 17
+        symbol: "G"
+        loot_pool: ["plate_mail", "gold_chest", "health_potion"]
+    lich:
+        name: "Lich King"
+        type: "boss"
+        hp: 450
+        attack: 25
+        defense: 15
+        symbol: "B"
+        loot_pool: ["magic_robe", "gold_chest", "mana_potion", "shadow_cloak"]
+    demon_lord:
+        name: "Demon Lord"
+        type: "boss"
+        hp: 600
+        attack: 30
+        defense: 30
+        symbol: "B"
+        loot_pool: ["plate_mail", "gold_chest", "health_potion", "shadow_cloak"]

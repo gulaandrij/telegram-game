@@ -1,0 +1,25 @@
+heroes:
+    warrior:
+        name: "Warrior"
+        type: "warrior"
+        hp: 120
+        mana: 0
+        attack: 18
+        defense: 10
+        symbol: "W"
+    mage:
+        name: "Mage"
+        type: "mage"
+        hp: 90
+        mana: 100
+        attack: 26
+        defense: 6
+        symbol: "M"
+    rogue:
+        name: "Rogue"
+        type: "rogue"
+        hp: 100
+        mana: 0
+        attack: 20
+        defense: 8
+        symbol: "R"

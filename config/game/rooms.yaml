@@ -1,0 +1,23 @@
+rooms:
+    entrance:
+        - description: "You stand at the entrance of the dungeon. Cold air blows from within, smelling of damp earth and ancient stone."
+        - description: "A narrow staircase leads down into the darkness. The air is thick with the scent of mildew and decay."
+    exit:
+        - description: "A faint light glimmers from a stone archway. This must be the path deeper into the unknown."
+        - description: "A heavy iron door stands slightly ajar, revealing a glimpse of a deeper level below."
+    treasure:
+        - description: "The room is filled with a soft golden glow. In the center, a chest sits on a pedestal, its lock beckoning to be broken."
+        - description: "Amidst the dust and cobwebs, a small wooden crate sits tucked into a corner, its lid loose."
+    merchant:
+        - description: "A flickering lantern illuminates a corner filled with oddities. A hooded figure stands behind a makeshift counter, waiting for a deal."
+        - description: "A warm glow emanates from a small campfire in the center of the room. A merchant is busy sorting through his wares."
+    monster:
+        - description: "The air in this chamber is thick with the musk of beasts and the metallic tang of dried blood."
+        - description: "Bones of less fortunate explorers crunch underfoot. You are not alone here."
+        - description: "Shadows dance on the walls, cast by something moving just beyond the edge of your vision."
+        - description: "The silence is broken by the low, guttural growl of a predator waiting in the dark."
+    empty:
+        - description: "A dark, empty chamber with cracked stone walls and cobwebs hanging from the ceiling."
+        - description: "Water drips rhythmically from a crack in the ceiling, echoing through this desolate room."
+        - description: "The air here is stale and heavy. Dust blankets the floor, undisturbed for centuries."
+        - description: "Remnants of ancient carvings are barely visible on the walls, worn down by time."
